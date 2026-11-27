@@ -1,5 +1,6 @@
 # Propensity Score Matching and Interval Regression for ASHMPS
 Analyzing the results of the 2023 American Seafood Harvesters Marketing Practices Survey using Propensity Score Matching and Interval Regression.
+
 **Open Access article:** Advani S, O’Hara JK, Stoll JS. Off the boat and into the bank: direct market channels and seafood sales. Agricultural and Resource Economics Review. Published online 2026:1-20. doi:10.1017/age.2026.10045
 
 **Abstract**
